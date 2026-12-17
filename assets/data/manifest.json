@@ -1,0 +1,229 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Գլխավոր էջ"
+    },
+    {
+      "path": "/foundations",
+      "title": "Մաթեմատիկական հիմքեր"
+    },
+    {
+      "path": "/chapters/napier",
+      "title": "Նեպերը և լոգարիթմական աղյուսակները"
+    },
+    {
+      "path": "/chapters/entropy",
+      "title": "Էնտրոպիա (Շեննոն)"
+    },
+    {
+      "path": "/chapters/compression",
+      "title": "Տվյալների սեղմումը"
+    },
+    {
+      "path": "/chapters/complexity",
+      "title": "Ալգորիթմների բարդությունը"
+    },
+    {
+      "path": "/chapters/binary-search",
+      "title": "Երկուական որոնումը իրական կյանքում"
+    },
+    {
+      "path": "/chapters/scales",
+      "title": "Լոգարիթմական սանդղակներ"
+    },
+    {
+      "path": "/chapters/cryptography",
+      "title": "Թվեր և կրիպտոգրաֆիա"
+    },
+    {
+      "path": "/reference/what-is-logarithm",
+      "title": "Ինչ է լոգարիթմը"
+    },
+    {
+      "path": "/reference/logarithm-properties",
+      "title": "Լոգարիթմի հատկությունները"
+    },
+    {
+      "path": "/reference/change-of-base",
+      "title": "Բազայի փոփոխության բանաձև"
+    },
+    {
+      "path": "/reference/logarithm-bases",
+      "title": "Տարբեր հիմքեր՝ ln, lg, lb"
+    },
+    {
+      "path": "/reference/logarithm-graph",
+      "title": "Լոգարիթմական ֆունկցիայի գրաֆիկն ու վարքը"
+    },
+    {
+      "path": "/reference/logarithmic-scale",
+      "title": "Լոգարիթմական սանդղակ"
+    },
+    {
+      "path": "/reference/logarithms-in-languages",
+      "title": "Լոգարիթմներ ծրագրավորման լեզուներում"
+    },
+    {
+      "path": "/reference/asymptotic-notation",
+      "title": "Ասիմպտոտիկ նշանակումներ"
+    },
+    {
+      "path": "/reference/why-log-n",
+      "title": "Ինչու է O(log n)-ը օգտակար"
+    },
+    {
+      "path": "/reference/binary-search",
+      "title": "Երկուական որոնում"
+    },
+    {
+      "path": "/reference/master-theorem",
+      "title": "Divide and Conquer և Master Theorem"
+    },
+    {
+      "path": "/reference/trees-and-heaps",
+      "title": "Երկուական ծառեր, heap և հավասարակշռված ծառեր"
+    },
+    {
+      "path": "/reference/binary-exponentiation",
+      "title": "Արագ աստիճանավորում"
+    },
+    {
+      "path": "/reference/euclidean-algorithm",
+      "title": "Էվկլիդեսի ալգորիթմ"
+    },
+    {
+      "path": "/reference/logarithmic-data-structures",
+      "title": "Լոգարիթմական տվյալային կառուցվածքներ"
+    },
+    {
+      "path": "/reference/skip-list-btree-trie",
+      "title": "Skip List, B-tree և Trie"
+    },
+    {
+      "path": "/reference/n-log-n-algorithms",
+      "title": "O(n log n) ալգորիթմներ"
+    },
+    {
+      "path": "/reference/harmonic-sums-stirling",
+      "title": "Հարմոնիկ գումարներ և Stirling-ի բանաձև"
+    },
+    {
+      "path": "/reference/floating-point-logarithms",
+      "title": "Լողացող կետով թվեր և IEEE 754"
+    },
+    {
+      "path": "/reference/log1p-expm1",
+      "title": "log1p, expm1 և ճշգրտություն"
+    },
+    {
+      "path": "/reference/log-space",
+      "title": "Log-space և log-sum-exp"
+    },
+    {
+      "path": "/reference/logarithms-machine-learning",
+      "title": "Լոգարիթմները մեքենայական ուսուցման մեջ"
+    },
+    {
+      "path": "/reference/information-theory",
+      "title": "Տեղեկատվության տեսություն և էնտրոպիա"
+    },
+    {
+      "path": "/reference/implementing-logarithms",
+      "title": "Լոգարիթմների ինքնուրույն իրականացում"
+    },
+    {
+      "path": "/reference/integer-log2-bit-tricks",
+      "title": "Ամբողջ թվի log₂ հնարքներ"
+    },
+    {
+      "path": "/reference/discrete-logarithm",
+      "title": "Դիսկրետ լոգարիթմ և կրիպտոգրաֆիա"
+    },
+    {
+      "path": "/reference/probabilistic-data-structures",
+      "title": "Հավանականային տվյալային կառուցվածքներ"
+    },
+    {
+      "path": "/reference/logarithmic-data-analysis",
+      "title": "Լոգարիթմները տվյալների վերլուծության մեջ"
+    },
+    {
+      "path": "/reference/decibels-graphics",
+      "title": "Աուդիո, դեցիբելներ, գրաֆիկա և gamma"
+    },
+    {
+      "path": "/reference/benfords-law",
+      "title": "Բենֆորդի օրենք"
+    },
+    {
+      "path": "/reference/large-numbers-digits",
+      "title": "Մեծ թվեր և թվանշանների քանակ"
+    },
+    {
+      "path": "/reference/performance-analysis",
+      "title": "Ժամանակի չափում և արդյունավետության վերլուծություն"
+    },
+    {
+      "path": "/reference/common-mistakes",
+      "title": "Տարածված սխալներ"
+    },
+    {
+      "path": "/reference/solved-problems",
+      "title": "20 լուծված խնդիր"
+    },
+    {
+      "path": "/reference/quick-reference",
+      "title": "Արագ տեղեկատու"
+    },
+    {
+      "path": "/reference/glossary",
+      "title": "Բառարան"
+    },
+    {
+      "path": "/reference/further-reading",
+      "title": "Լրացուցիչ ընթերցանություն"
+    },
+    {
+      "path": "/python-lab",
+      "title": "Python լաբորատորիա"
+    },
+    {
+      "path": "/experiments",
+      "title": "Փորձերի գրադարան"
+    },
+    {
+      "path": "/quizzes",
+      "title": "Թեստեր և առաջադրանքներ"
+    },
+    {
+      "path": "/formulas",
+      "title": "Բանաձևերի գրադարան"
+    },
+    {
+      "path": "/glossary",
+      "title": "Հայերեն–անգլերեն բառարան"
+    },
+    {
+      "path": "/knowledge-map",
+      "title": "Գիտելիքների քարտեզ"
+    },
+    {
+      "path": "/presentation-guide",
+      "title": "Ներկայացման ուղեցույց"
+    },
+    {
+      "path": "/technical-observations",
+      "title": "Տեխնիկական դիտարկումներ"
+    },
+    {
+      "path": "/about",
+      "title": "Նախագծի մասին"
+    }
+  ],
+  "chapterCount": 7,
+  "topicCount": 37,
+  "slidesInspected": 21,
+  "pdfPagesInspected": 85,
+  "basePath": "/Log_Project"
+}
