@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="hy">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F5F0E6"><meta name="description" content="Լոգարիթմները ծրագրավորման մեջ․ հայերեն կրթական հարթակ՝ մաթեմատիկայով, ալգորիթմներով և ինտերակտիվ փորձերով։">
+<title>Լոգարիթմի հատկությունները · Լոգարիթմները ծրագրավորման մեջ</title>
+<link rel="stylesheet" href="/Log_Project/assets/css/site.css">
+<script defer src="/Log_Project/assets/js/config.js"></script><script defer src="/Log_Project/assets/js/math.js"></script><script defer src="/Log_Project/assets/js/app.js"></script>
+</head>
+<body data-route='/reference/logarithm-properties'>
+<a class="skip-link" href="#main-content">Անցնել հիմնական բովանդակությանը</a>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar" aria-label="Հիմնական նավարկում">
+  <a class="brand" href="/Log_Project/" aria-label="Գլխավոր էջ">
+    <span class="brand-mark">log<span>₂</span></span><span class="brand-copy"><b>Լոգարիթմները</b><small>ծրագրավորման մեջ</small></span>
+  </a>
+  <nav id="main-nav" class="main-nav">
+    <div class="nav-group"><div class="nav-label">Սկիզբ</div>
+      <a href="/Log_Project/" data-nav="/">Գլխավոր էջ</a><a href="/Log_Project/foundations/" data-nav="/foundations">Մաթեմատիկական հիմքեր</a>
+    </div>
+    <div class="nav-group"><div class="nav-label">Յոթ հիմնական գլուխ</div>
+      <a href="/Log_Project/chapters/napier/" data-nav="/chapters/napier"><span class="nav-number">01</span>Նեպերը և լոգարիթմական աղյուսակները</a><a href="/Log_Project/chapters/entropy/" data-nav="/chapters/entropy"><span class="nav-number">02</span>Էնտրոպիա (Շեննոն)</a><a href="/Log_Project/chapters/compression/" data-nav="/chapters/compression"><span class="nav-number">03</span>Տվյալների սեղմումը</a><a href="/Log_Project/chapters/complexity/" data-nav="/chapters/complexity"><span class="nav-number">04</span>Ալգորիթմների բարդությունը</a><a href="/Log_Project/chapters/binary-search/" data-nav="/chapters/binary-search"><span class="nav-number">05</span>Երկուական որոնումը իրական կյանքում</a><a href="/Log_Project/chapters/scales/" data-nav="/chapters/scales"><span class="nav-number">06</span>Լոգարիթմական սանդղակներ</a><a href="/Log_Project/chapters/cryptography/" data-nav="/chapters/cryptography"><span class="nav-number">07</span>Թվեր և կրիպտոգրաֆիա</a>
+    </div>
+    <div class="nav-group"><div class="nav-label">Գործիքներ</div>
+      <a href="/Log_Project/experiments/" data-nav="/experiments">Փորձերի գրադարան</a><a href="/Log_Project/python-lab/" data-nav="/python-lab">Python լաբորատորիա</a><a href="/Log_Project/quizzes/" data-nav="/quizzes">Թեստեր և առաջադրանքներ</a>
+    </div>
+    <div class="nav-group"><div class="nav-label">Տեղեկատու</div>
+      <a href="/Log_Project/formulas/" data-nav="/formulas">Բանաձևեր</a><a href="/Log_Project/glossary/" data-nav="/glossary">Բառարան</a><a href="/Log_Project/knowledge-map/" data-nav="/knowledge-map">Գիտելիքների քարտեզ</a><a href="/Log_Project/presentation-guide/" data-nav="/presentation-guide">Ներկայացման ուղեցույց</a><a href="/Log_Project/technical-observations/" data-nav="/technical-observations">Տեխնիկական դիտարկումներ</a><a href="/Log_Project/about/" data-nav="/about">Նախագծի մասին</a>
+    </div>
+    <div class="nav-group"><div class="nav-label">Ընդլայնված գրադարան</div><a href="/Log_Project/reference/what-is-logarithm/" data-nav-prefix="/reference/">Բոլոր 37 թեմաները <span class="nav-count">37</span></a></div>
+  </nav>
+  <div class="sidebar-bottom"><div class="mini-progress"><div class="mini-progress-label"><span>Ուսումնասիրություն</span><b id="sidebar-progress">0%</b></div><div class="progress-track"><i id="sidebar-progress-fill"></i></div></div><small>Առանց հաշվի · առաջընթացը պահվում է այս սարքում</small></div>
+</aside>
+<div class="main-column">
+<header class="topbar">
+  <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Բացել նավարկման ցանկը" aria-expanded="false">☰</button>
+  <div class="breadcrumbs" id="breadcrumbs"><a href="/Log_Project/">Գլխավոր</a><span>›</span><span>Ուսումնական հարթակ</span></div>
+  <div class="top-actions">
+    <button class="search-trigger" id="search-trigger" aria-label="Որոնել կայքում"><span>⌕</span><span class="search-hint">Որոնել ամբողջ նյութում</span><kbd>⌘ K</kbd></button>
+    <button class="icon-button" id="reading-toggle" title="Ընթերցման ռեժիմ" aria-label="Փոխել ընթերցման ռեժիմը">Aa</button>
+    <button class="icon-button" id="theme-toggle" title="Փոխել լուսավորությունը" aria-label="Փոխել գունային թեման">◐</button>
+  </div>
+</header>
+<main id="main-content" class="main-content" tabindex="-1"><div class="loading-state"><span class="loader"></span><p>Նյութը բեռնվում է…</p></div></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+</div>
+<div class="search-overlay" id="search-overlay" hidden>
+ <section class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-title">
+  <div class="search-dialog-head"><h2 id="search-title">Որոնում ամբողջ նյութում</h2><button class="icon-button" id="search-close" aria-label="Փակել որոնումը">×</button></div>
+  <label class="visually-hidden" for="global-search">Որոնման բառը</label><input id="global-search" class="global-search-input" type="search" placeholder="Գրիր թեմա, բանաձև կամ հասկացություն…" autocomplete="off">
+  <div class="search-results-meta" id="search-results-meta">Գրիր առնվազն երկու նիշ։</div><div class="search-results" id="search-results"></div>
+ </section>
+</div>
+</body></html>

@@ -1,0 +1,3 @@
+let pyodide=null,loading=null;
+async function runtime(){if(pyodide)return pyodide;if(!loading){self.postMessage({type:'loading'});importScripts('https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js');loading=loadPyodide({indexURL:'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/'});}pyodide=await loading;pyodide.setStdout({batched:s=>self.postMessage({type:'stdout',text:s+'\n'})});pyodide.setStderr({batched:s=>self.postMessage({type:'stderr',text:s+'\n'})});self.postMessage({type:'ready'});return pyodide}
+self.onmessage=async e=>{if(e.data?.type!=='run')return;try{const py=await runtime();await py.runPythonAsync(e.data.code);self.postMessage({type:'result'});}catch(err){self.postMessage({type:'error',message:String(err)});}};
